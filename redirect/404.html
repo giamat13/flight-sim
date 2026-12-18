@@ -1,0 +1,18 @@
+<!doctype html>
+<meta charset="utf-8"><title>Flight Simulator moved</title>
+<meta http-equiv="refresh" content="3;url=https://flightsim.giamat13.com/">
+<script>
+(function () {
+  var d = {};
+  try {
+    for (var i = 0; i < localStorage.length; i++) {
+      var k = localStorage.key(i);
+      if (k.indexOf('ap_cache_') !== 0 && k !== 'flight-sim-country-cache') d[k] = localStorage.getItem(k);
+    }
+  } catch (e) {}
+  var p = location.pathname.replace(/^\/flight-sim\/?/, '');
+  var h = Object.keys(d).length ? '#migrate=' + encodeURIComponent(JSON.stringify(d)) : '';
+  location.replace('https://flightsim.giamat13.com/' + p + location.search + h);
+})();
+</script>
+<p>Moved to <a href="https://flightsim.giamat13.com/">flightsim.giamat13.com</a></p>

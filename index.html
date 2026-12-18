@@ -4,6 +4,18 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Flight Simulator</title>
+    <script>
+      // One-time import of data from the old github.io origin (see redirect/index.html).
+      (function () {
+        var m = location.hash.match(/^#migrate=(.*)$/);
+        if (!m) return;
+        try {
+          var d = JSON.parse(decodeURIComponent(m[1]));
+          if (!localStorage.length) for (var k in d) localStorage.setItem(k, d[k]);
+        } catch (e) {}
+        history.replaceState(null, '', location.pathname + location.search);
+      })();
+    </script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-9025XV85CH"></script>
     <script>

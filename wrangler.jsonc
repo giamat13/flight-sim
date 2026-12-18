@@ -1,0 +1,6 @@
+{
+  "name": "flight-sim",
+  "compatibility_date": "2026-12-18",
+  "assets": { "directory": "./dist" },
+  "routes": [{ "pattern": "flightsim.giamat13.com", "custom_domain": true }]
+}

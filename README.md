@@ -203,7 +203,7 @@ git commit -m "Build for production"
 git push origin main
 ```
 
-The app will be live at: `https://giamat13.github.io/flight-sim/`
+The app will be live at: `https://flightsim.giamat13.com/`
 
 ## API Usage
 

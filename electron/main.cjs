@@ -44,7 +44,7 @@ function createWindow() {
   }
 
   sendGAEvent(clientId, 'session_start', { page_title: 'Flight Simulator Desktop', engagement_time_msec: 1 });
-  sendGAEvent(clientId, 'page_view', { page_title: 'Flight Simulator Desktop', page_location: 'https://giamat13.github.io/flight-sim/desktop', engagement_time_msec: 1 });
+  sendGAEvent(clientId, 'page_view', { page_title: 'Flight Simulator Desktop', page_location: 'https://flightsim.giamat13.com/desktop', engagement_time_msec: 1 });
 
   const win = new BrowserWindow({
     width: 1280,
